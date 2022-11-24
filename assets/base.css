@@ -2261,12 +2261,12 @@ input[type='checkbox'] {
     grid-template-areas:
       'heading icons'
       'navigation navigation';
-    grid-template-columns: 1fr auto;
+    grid-template-columns: 6rem auto;
   }
 
   .header--middle-left {
-    grid-template-areas: 'heading navigation icons';
-    grid-template-columns: auto auto 1fr;
+    grid-template-areas: 'heading navigation';
+    grid-template-columns: minmax(max-content, 6rem) auto;
     column-gap: 2rem;
   }
 
@@ -2308,7 +2308,6 @@ input[type='checkbox'] {
 
 .header__heading-link {
   display: inline-block;
-  padding: 0.75rem;
   text-decoration: none;
   word-break: break-word;
 }
@@ -2599,6 +2598,7 @@ details[open] > .header__submenu {
 .header__inline-menu {
   margin-left: -1.2rem;
   grid-area: navigation;
+  justify-self: end;
   display: none;
 }
 
