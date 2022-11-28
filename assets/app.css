@@ -1,5 +1,24 @@
 
-/* Header menu */
+/*
+* Global 
+*/
+
+body.matiz-body {
+  padding: 3rem;
+}
+
+:root {
+  --matiz-line-spacing-24: 24px;
+  --matiz-character-spacing-2: 2px;
+}
+
+
+
+/*
+* Header
+* Overrides: base.css
+*/
+
 .header__inline-menu {
   justify-self: end;
   align-self: end;
@@ -29,8 +48,31 @@
     grid-template-areas: 'heading navigation';
     grid-template-columns: minmax(max-content, 6rem) auto;
   }
+
+  .header__heading,
+  .header__heading-link {
+    justify-self: end;
+  }
 }
 
 .header__heading-link {
   padding: 0;
+}
+
+
+/*
+* Image Banner
+* Overrides: section-image-banner
+*/
+
+
+.banner__heading {
+  font-weight: 900;
+  font-size: 7.6rem;
+}
+
+.banner__buttons .button {
+  font-size: 2rem;
+  letter-spacing: var(--matiz-character-spacing-2);
+  line-height: var(--matiz-line-spacing-24);
 }
