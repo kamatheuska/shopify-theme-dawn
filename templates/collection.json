@@ -1,87 +1,5 @@
 {
   "sections": {
-    "5f08b6f5-0b77-40ec-be22-2725237fdbfc": {
-      "type": "collection-list",
-      "blocks": {
-        "template--15928001560773__5f08b6f5-0b77-40ec-be22-2725237fdbfc-1669653154b6d0404d-0": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": "alberto-ruiz-villar"
-          }
-        },
-        "template--15928001560773__5f08b6f5-0b77-40ec-be22-2725237fdbfc-1669653154b6d0404d-1": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": "alex-voinea"
-          }
-        },
-        "template--15928001560773__5f08b6f5-0b77-40ec-be22-2725237fdbfc-1669653154b6d0404d-2": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": "antoni-bellmunt-trafach"
-          }
-        },
-        "11434fd2-64be-42a3-8477-cd970880f700": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": "arne-jacobsen"
-          }
-        },
-        "c49a34fa-4dc9-49d0-aed9-afb86a2339c3": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": ""
-          }
-        },
-        "cb94ae58-c654-480f-b943-4940d12c3ad7": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": ""
-          }
-        },
-        "033cd608-96e3-4baa-8565-59fc95b55a54": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": ""
-          }
-        },
-        "b2967f5d-66c0-40a2-a9d1-d2032593ebb0": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": ""
-          }
-        },
-        "2b9f0cd2-8e5f-4550-b1ad-f6fd3f6d7ce5": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": ""
-          }
-        }
-      },
-      "block_order": [
-        "template--15928001560773__5f08b6f5-0b77-40ec-be22-2725237fdbfc-1669653154b6d0404d-0",
-        "template--15928001560773__5f08b6f5-0b77-40ec-be22-2725237fdbfc-1669653154b6d0404d-1",
-        "template--15928001560773__5f08b6f5-0b77-40ec-be22-2725237fdbfc-1669653154b6d0404d-2",
-        "11434fd2-64be-42a3-8477-cd970880f700",
-        "c49a34fa-4dc9-49d0-aed9-afb86a2339c3",
-        "cb94ae58-c654-480f-b943-4940d12c3ad7",
-        "033cd608-96e3-4baa-8565-59fc95b55a54",
-        "b2967f5d-66c0-40a2-a9d1-d2032593ebb0",
-        "2b9f0cd2-8e5f-4550-b1ad-f6fd3f6d7ce5"
-      ],
-      "settings": {
-        "title": "Artists",
-        "heading_size": "h1",
-        "image_ratio": "square",
-        "columns_desktop": 3,
-        "color_scheme": "background-1",
-        "show_view_all": true,
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "banner": {
       "type": "main-collection-banner",
       "disabled": true,
@@ -93,6 +11,7 @@
     },
     "product-grid": {
       "type": "main-collection-product-grid",
+      "disabled": true,
       "settings": {
         "products_per_page": 16,
         "columns_desktop": 4,
@@ -108,11 +27,51 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "f509fbd3-012d-4f43-a348-62e9020d32a4": {
+      "type": "matiz-collection-list",
+      "blocks": {
+        "template--15928001560773__f509fbd3-012d-4f43-a348-62e9020d32a4-1669658456f0ef1c3a-0": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "template--15928001560773__f509fbd3-012d-4f43-a348-62e9020d32a4-1669658456f0ef1c3a-1": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "template--15928001560773__f509fbd3-012d-4f43-a348-62e9020d32a4-1669658456f0ef1c3a-2": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001560773__f509fbd3-012d-4f43-a348-62e9020d32a4-1669658456f0ef1c3a-0",
+        "template--15928001560773__f509fbd3-012d-4f43-a348-62e9020d32a4-1669658456f0ef1c3a-1",
+        "template--15928001560773__f509fbd3-012d-4f43-a348-62e9020d32a4-1669658456f0ef1c3a-2"
+      ],
+      "settings": {
+        "title": "Artist",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
-    "5f08b6f5-0b77-40ec-be22-2725237fdbfc",
     "banner",
-    "product-grid"
+    "product-grid",
+    "f509fbd3-012d-4f43-a348-62e9020d32a4"
   ]
 }

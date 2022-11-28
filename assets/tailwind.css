@@ -553,6 +553,10 @@ video {
   isolation: isolate;
 }
 
+.mb-\[81px\] {
+  margin-bottom: 81px;
+}
+
 .mb-40 {
   margin-bottom: 10rem;
 }
@@ -561,8 +565,8 @@ video {
   margin-bottom: 6rem;
 }
 
-.mb-\[81px\] {
-  margin-bottom: 81px;
+.mt-\[50px\] {
+  margin-top: 50px;
 }
 
 .block {
@@ -593,20 +597,12 @@ video {
   height: 30px;
 }
 
-.h-\[120px\] {
-  height: 120px;
-}
-
 .w-full {
   width: 100%;
 }
 
 .w-\[30px\] {
   width: 30px;
-}
-
-.w-\[120px\] {
-  width: 120px;
 }
 
 .grid-cols-2 {
@@ -635,21 +631,21 @@ video {
   white-space: nowrap;
 }
 
-.rounded-full {
-  border-radius: 9999px;
-}
-
 .object-cover {
   -o-object-fit: cover;
      object-fit: cover;
 }
 
-.pt-5 {
-  padding-top: 1.25rem;
-}
-
 .pl-6 {
   padding-left: 1.5rem;
+}
+
+.pl-\[60px\] {
+  padding-left: 60px;
+}
+
+.text-\[76px\] {
+  font-size: 76px;
 }
 
 .text-2xl {
@@ -657,26 +653,12 @@ video {
   line-height: 2rem;
 }
 
-.text-4xl {
-  font-size: 2.25rem;
-  line-height: 2.5rem;
-}
-
-.text-9xl {
-  font-size: 8rem;
-  line-height: 1;
-}
-
-.text-\[76px\] {
-  font-size: 76px;
+.font-black {
+  font-weight: 900;
 }
 
 .font-bold {
   font-weight: 700;
-}
-
-.font-black {
-  font-weight: 900;
 }
 
 .uppercase {
@@ -722,16 +704,8 @@ video {
 }
 
 @media (min-width: 768px) {
-  .md\:h-\[100px\] {
-    height: 100px;
-  }
-
   .md\:h-\[120px\] {
     height: 120px;
-  }
-
-  .md\:w-\[100px\] {
-    width: 100px;
   }
 
   .md\:w-\[120px\] {
