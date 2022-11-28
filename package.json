@@ -1,0 +1,13 @@
+{
+  "name": "matiz-theme",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "@shopify/cli": "^3.23.0",
+    "@shopify/theme": "^3.23.0"
+  },
+  "scripts": {
+    "build": "npx tailwindcss -i ./src/css/tailwind.css -o ./assets/tailwind.css --watch"
+  }
+}
