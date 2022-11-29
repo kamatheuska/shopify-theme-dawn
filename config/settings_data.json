@@ -11,17 +11,17 @@
     "gradient_background_1": "",
     "colors_background_2": "#f3f3f3",
     "gradient_background_2": "",
-    "type_header_font": "work_sans_n4",
+    "type_header_font": "work_sans_n9",
     "heading_scale": 100,
     "type_body_font": "work_sans_n4",
     "body_scale": 100,
     "page_width": 1600,
     "spacing_sections": 0,
-    "spacing_grid_horizontal": 8,
-    "spacing_grid_vertical": 8,
+    "spacing_grid_horizontal": 24,
+    "spacing_grid_vertical": 40,
     "buttons_border_thickness": 1,
     "buttons_border_opacity": 100,
-    "buttons_radius": 16,
+    "buttons_radius": 30,
     "buttons_shadow_opacity": 0,
     "buttons_shadow_horizontal_offset": 0,
     "buttons_shadow_vertical_offset": 4,
@@ -108,7 +108,7 @@
     "social_twitter_link": "",
     "social_facebook_link": "",
     "social_pinterest_link": "",
-    "social_instagram_link": "",
+    "social_instagram_link": "https:\/\/www.instagram.com\/matiz_bcn\/",
     "social_tiktok_link": "",
     "social_tumblr_link": "",
     "social_snapchat_link": "",
@@ -131,7 +131,7 @@
         "type": "header",
         "settings": {
           "color_scheme": "background-1",
-          "logo": "shopify:\/\/shop_images\/g555.png",
+          "logo": "shopify:\/\/shop_images\/transparent_m_in_circle_thinner.png",
           "logo_width": 60,
           "logo_position": "middle-left",
           "menu": "main-menu",
@@ -140,8 +140,8 @@
           "enable_sticky_header": true,
           "mobile_logo_position": "center",
           "margin_bottom": 0,
-          "padding_top": 20,
-          "padding_bottom": 20
+          "padding_top": 0,
+          "padding_bottom": 32
         }
       },
       "footer": {
@@ -161,10 +161,17 @@
               "menu": "footer"
             }
           },
+          "3fc2343d-da00-4523-898a-8ebee0b0f970": {
+            "type": "link_list",
+            "settings": {
+              "heading": "Website by",
+              "menu": "website-by-haipox"
+            }
+          },
           "footer-2": {
             "type": "text",
             "settings": {
-              "heading": "Our mission",
+              "heading": "Made",
               "subtext": "<p>Share contact information, store details, and brand content with your customers.<\/p>"
             }
           }
@@ -172,6 +179,7 @@
         "block_order": [
           "footer-0",
           "footer-1",
+          "3fc2343d-da00-4523-898a-8ebee0b0f970",
           "footer-2"
         ],
         "settings": {

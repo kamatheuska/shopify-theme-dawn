@@ -2,40 +2,40 @@
 <div>
 
   <div class="product-grid-container" id="ProductGridContainer">
-    <header class="mb-[81px]">
-      <h2 class="text-[76px] font-black">{{ section.settings.title | escape }}</h2>
+    <header class="tw-mb-[81px]">
+      <h2 class="tw-text-[76px] tw-font-black">{{ section.settings.title | escape }}</h2>
     </header>
     {%- paginate collections by 10 -%}
       {%- if collection.size == 0 -%}
       {%- else -%}
-        <ul class="lg:grid grid-cols-2 gap-y-24 mb-40">
+        <ul class="lg:tw-grid tw-grid-cols-2 tw-gap-y-24 tw-mb-40">
           {% for collection in collections -%}
             <li class="">
               <a
                 :href="#"
-                class="block w-full mb-24 lg:mb-0"
+                class="tw-block tw-w-full tw-mb-24 lg:tw-mb-0"
               >
                 <figure>
                   <img
-                    class="w-full h-[400px] object-cover mb-"
+                    class="tw-w-full tw-h-[400px] tw-object-cover"
                     src="{{ collection.products[0].featured_image | image_url }}"
                     alt="{{ collection.image.alt }}"
                   >
-                  <figcaption class="flex mt-[50px]">
+                  <figcaption class="tw-flex tw-mt-[50px]">
                     <img
-                      class="h-[30px] w-[30px] md:h-[120px]  md:w-[120px] object-cover"
+                      class="tw-h-[30px] tw-w-[30px] md:tw-h-[120px]  md:tw-w-[120px] tw-object-cover"
                       src="{{ collection.image.src | image_url }}"
                       alt="{{ collection.image.alt }}"
                     >
-                    <div class="pl-[60px] flex flex-col justify-center">
-                      <h2 class="text-2xl md:text-5xl font-bold">
+                    <div class="tw-pl-[60px] tw-flex tw-flex-col tw-justify-center">
+                      <h2 class="tw-text-2xl md:tw-text-5xl tw-font-bold">
                         {{ collection.title }}
                       </h2>
                         <p>
                         {% assign tags = collection.metafields.details.tags | split: "," %}
                         {% for tag in tags  %}
                           <span
-                            class="after:content-['|'] last:after:content-[''] after:mx-2 last:after:mx-0"
+                            class="after:tw-content-['|'] last:after:tw-content-[''] after:tw-mx-2 last:after:tw-mx-0"
                           >
                             {{ tag }}
                           </span>
