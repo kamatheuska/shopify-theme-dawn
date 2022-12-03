@@ -1,6 +1,5 @@
 {{ 'section-collection-list.css' | asset_url | stylesheet_tag }}
 <div>
-
   <div class="product-grid-container" id="ProductGridContainer">
     <header class="tw-mb-[81px]">
       <h2 class="tw-text-[76px] tw-font-black">{{ section.settings.title | escape }}</h2>
@@ -12,7 +11,7 @@
           {% for collection in collections -%}
             <li class="">
               <a
-                :href="#"
+                href="{{  collection.handle  }}"
                 class="tw-block tw-w-full tw-mb-24 lg:tw-mb-0"
               >
                 <figure>
