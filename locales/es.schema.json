@@ -977,6 +977,15 @@
             }
           }
         },
+        "font_color": {
+          "name": "Font Color",
+          "settings": {
+            "heading": {
+              "label": "Color del texto",
+              "info": "Use a hex value like #6d6d6d"
+            }
+          }
+        },
         "text": {
           "name": "Texto",
           "settings": {
@@ -994,6 +1003,10 @@
                 "label": "Mayúscula"
               },
               "label": "Estilo de texto"
+            },
+            "font_color": {
+              "label": "Color del texto",
+              "info": "Usa cualquier color CSS válido, como #6d6d6d o red"
             }
           }
         },

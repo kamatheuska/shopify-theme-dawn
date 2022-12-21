@@ -1161,6 +1161,10 @@
           "settings": {
             "heading": {
               "label": "Heading"
+            },
+            "font_color": {
+              "label": "Font Color",
+              "info": "Use any valid CSS Color, like #6d6d6d or red"
             }
           }
         },
@@ -1181,6 +1185,10 @@
                 "label": "Uppercase"
               },
               "label": "Text style"
+            },
+            "font_color": {
+              "label": "Font Color",
+              "info": "Use any valid CSS Color, like #6d6d6d or red"
             }
           }
         },
