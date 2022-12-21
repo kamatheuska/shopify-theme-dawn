@@ -1187,7 +1187,7 @@
               "label": "Text style"
             },
             "font_color": {
-              "label": "Font Color",
+              "label": "First button font color",
               "info": "Use any valid CSS Color, like #6d6d6d or red"
             }
           }
@@ -1214,6 +1214,14 @@
             },
             "button_style_secondary_2": {
               "label": "Use outline button style"
+            },
+            "font_color_1": {
+              "label": "Font Color",
+              "info": "Use any valid CSS Color, like #6d6d6d or red"
+            },
+            "font_color_2": {
+              "label": "Second button font color",
+              "info": "Use any valid CSS Color, like #6d6d6d or red"
             }
           }
         }

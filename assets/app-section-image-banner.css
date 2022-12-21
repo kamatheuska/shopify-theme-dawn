@@ -1,0 +1,26 @@
+
+
+/*
+* Image Banner
+* Overrides: section-image-banner
+*/
+
+@media screen and (min-width: 990px) {
+
+  .banner__heading {
+    font-weight: 900;
+    font-size: 7.6rem;
+  }
+  .banner__buttons .button {
+    font-size: 2rem;
+    letter-spacing: var(--matiz-character-spacing-2);
+    line-height: var(--matiz-line-spacing-24);
+  }
+  .banner__content {
+    padding: 0;
+  }
+
+  .banner__box {
+    padding: 4rem 6rem;
+  }
+} 
