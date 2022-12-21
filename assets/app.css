@@ -4,9 +4,14 @@
 */
 
 body.matiz-body {
-  padding: 3rem;
+  padding: 1.5rem;
 }
 
+@media screen and (min-width: 990px) {
+  body.matiz-body {
+    padding: 3rem;
+  }
+}
 :root {
   --matiz-line-spacing-24: 24px;
   --matiz-character-spacing-2: 2px;
@@ -37,6 +42,14 @@ body.matiz-body {
   margin-right: 3rem;
 }
 
+.header {
+  grid-template-areas: 'heading icons right-icon';
+}
+
+header-drawer {
+  justify-self: end !important;
+  grid-area: right-icon;
+}
 
 @media screen and (min-width: 990px) {
   .header--top-left,
@@ -65,14 +78,16 @@ body.matiz-body {
 * Overrides: section-image-banner
 */
 
+@media screen and (min-width: 990px) {
 
-.banner__heading {
-  font-weight: 900;
-  font-size: 7.6rem;
-}
-
-.banner__buttons .button {
-  font-size: 2rem;
-  letter-spacing: var(--matiz-character-spacing-2);
-  line-height: var(--matiz-line-spacing-24);
-}
+  .banner__heading {
+    font-weight: 900;
+    font-size: 7.6rem;
+  }
+  .banner__buttons .button {
+    font-size: 2rem;
+    letter-spacing: var(--matiz-character-spacing-2);
+    line-height: var(--matiz-line-spacing-24);
+  }
+  
+} 

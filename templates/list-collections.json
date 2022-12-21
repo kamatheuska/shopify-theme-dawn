@@ -2,16 +2,232 @@
   "sections": {
     "main": {
       "type": "main-list-collections",
+      "disabled": true,
       "settings": {
         "title": "Collections",
         "sort": "alphabetical",
         "image_ratio": "square",
-        "columns_desktop": 3,
+        "columns_desktop": 2,
         "columns_mobile": "2"
+      }
+    },
+    "cf28fab0-6c92-4a17-a9a3-99fbd710cba3": {
+      "type": "matiz-collection-list",
+      "disabled": true,
+      "blocks": {
+        "template--15928001233093__cf28fab0-6c92-4a17-a9a3-99fbd710cba3-1670092167b72fa1ad-0": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "template--15928001233093__cf28fab0-6c92-4a17-a9a3-99fbd710cba3-1670092167b72fa1ad-1": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "template--15928001233093__cf28fab0-6c92-4a17-a9a3-99fbd710cba3-1670092167b72fa1ad-2": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001233093__cf28fab0-6c92-4a17-a9a3-99fbd710cba3-1670092167b72fa1ad-0",
+        "template--15928001233093__cf28fab0-6c92-4a17-a9a3-99fbd710cba3-1670092167b72fa1ad-1",
+        "template--15928001233093__cf28fab0-6c92-4a17-a9a3-99fbd710cba3-1670092167b72fa1ad-2"
+      ],
+      "settings": {
+        "title": "Artist",
+        "heading_size": "h2",
+        "image_ratio": "square",
+        "columns_desktop": 2,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    },
+    "2018aaa5-887d-4e2b-a777-ace4377b7c78": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15928001233093__2018aaa5-887d-4e2b-a777-ace4377b7c78-1670272801c3e3e1bb-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.<\/p>"
+          }
+        },
+        "f50e1e0c-3517-4df2-9a07-f75fb9db60b6": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><a href=\"\/collections\/palma-alvarino\" title=\"Palma Alvariño\">Palma Alvariño<\/a><\/p>",
+            "heading_size": "h1"
+          }
+        },
+        "014b865c-6ae8-4843-9127-f8965de8c758": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><a href=\"\/collections\/jordi-artigas\" title=\"Jordi Artigas\">Jordi Artigas<\/a><\/p>",
+            "heading_size": "h1"
+          }
+        },
+        "template--15928001233093__2018aaa5-887d-4e2b-a777-ace4377b7c78-1670272801c3e3e1bb-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><a href=\"\/collections\/alex-voinea\" title=\"Alex Voinea\">Alex Voinea<\/a><\/p>",
+            "heading_size": "h1"
+          }
+        },
+        "template--15928001233093__2018aaa5-887d-4e2b-a777-ace4377b7c78-1670272801c3e3e1bb-2": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001233093__2018aaa5-887d-4e2b-a777-ace4377b7c78-1670272801c3e3e1bb-1",
+        "f50e1e0c-3517-4df2-9a07-f75fb9db60b6",
+        "014b865c-6ae8-4843-9127-f8965de8c758",
+        "template--15928001233093__2018aaa5-887d-4e2b-a777-ace4377b7c78-1670272801c3e3e1bb-0",
+        "template--15928001233093__2018aaa5-887d-4e2b-a777-ace4377b7c78-1670272801c3e3e1bb-2"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 0
+      }
+    },
+    "dd3b1d76-0efd-4bc4-8024-0a0a390e9e5b": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15928001233093__dd3b1d76-0efd-4bc4-8024-0a0a390e9e5b-1670272801c3e3e1bb-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><a href=\"\/collections\/simon-cruz\" target=\"_blank\" title=\"Simon Cruz\">Simon Cruz<\/a><\/p>",
+            "heading_size": "h1"
+          }
+        },
+        "6a73f79a-694d-447d-9eaf-fde105a819d9": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><a href=\"\/collections\/carlos-delgado\" title=\"Carlos Delgado\">Carlos Delgado<\/a><\/p>",
+            "heading_size": "h1"
+          }
+        },
+        "a1d9be27-7b8d-4fcf-b0ac-b4261841ba79": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><a href=\"\/collections\/rafael-dussan\" title=\"Rafael Dussan\">Rafael Dussan<\/a><\/p>",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001233093__dd3b1d76-0efd-4bc4-8024-0a0a390e9e5b-1670272801c3e3e1bb-0",
+        "6a73f79a-694d-447d-9eaf-fde105a819d9",
+        "a1d9be27-7b8d-4fcf-b0ac-b4261841ba79"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "3b546ce8-d026-47aa-a15f-599534321ab6": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15928001233093__3b546ce8-d026-47aa-a15f-599534321ab6-1670272801c3e3e1bb-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><a href=\"\/collections\/carmen-carrazquez\" title=\"Carmen Carrazquez\">Carmen Carrazquez<\/a><\/p>",
+            "heading_size": "h1"
+          }
+        },
+        "97f8341e-5ad0-4afb-9ed7-f098d4e97002": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><a href=\"\/collections\/alberto-ruiz-villar\" title=\"Alberto ruiz Villar\">Alberto Ruiz Villar<\/a><\/p>",
+            "heading_size": "h1"
+          }
+        },
+        "e847603e-9d5d-420c-8078-969d6d2e6075": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><a href=\"\/collections\/irving-ramo\" title=\"Irving Ramò\">Irving Ramò<\/a><\/p>",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001233093__3b546ce8-d026-47aa-a15f-599534321ab6-1670272801c3e3e1bb-0",
+        "97f8341e-5ad0-4afb-9ed7-f098d4e97002",
+        "e847603e-9d5d-420c-8078-969d6d2e6075"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "a689863f-2566-415d-85dc-b1d3fecaadf1": {
+      "type": "rich-text",
+      "blocks": {
+        "16743643-3890-4804-9b0e-735cc595d157": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><a href=\"\/collections\/simon-sepulveda\" title=\"Simón Sepúlveda\">Simón Sepúlveda<\/a><\/p>",
+            "heading_size": "h1"
+          }
+        },
+        "template--15928001233093__a689863f-2566-415d-85dc-b1d3fecaadf1-1670335130668b90e2-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><a href=\"\/collections\/nicolas-cifuentes\" title=\"Nicolas Cifuentes\">Nicolas Cifuentes<\/a><\/p>",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "16743643-3890-4804-9b0e-735cc595d157",
+        "template--15928001233093__a689863f-2566-415d-85dc-b1d3fecaadf1-1670335130668b90e2-0"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     }
   },
   "order": [
-    "main"
+    "main",
+    "cf28fab0-6c92-4a17-a9a3-99fbd710cba3",
+    "2018aaa5-887d-4e2b-a777-ace4377b7c78",
+    "dd3b1d76-0efd-4bc4-8024-0a0a390e9e5b",
+    "3b546ce8-d026-47aa-a15f-599534321ab6",
+    "a689863f-2566-415d-85dc-b1d3fecaadf1"
   ]
 }

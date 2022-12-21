@@ -2,13 +2,148 @@
   "sections": {
     "main": {
       "type": "main-page",
+      "disabled": true,
       "settings": {
-        "padding_top": 28,
-        "padding_bottom": 28
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "c00648a4-6961-4960-b615-3bf8e32889a5": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15928001298629__c00648a4-6961-4960-b615-3bf8e32889a5-1670425291fe39e0a6-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>{{ page.title }}<\/p>",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001298629__c00648a4-6961-4960-b615-3bf8e32889a5-1670425291fe39e0a6-0"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "93ac726f-718e-45e1-b891-63ab7998f93b": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15928001298629__93ac726f-718e-45e1-b891-63ab7998f93b-1670425291fe39e0a6-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>{{ page.metafields.custom.fecha | metafield_tag }}<\/p>",
+            "heading_size": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001298629__93ac726f-718e-45e1-b891-63ab7998f93b-1670425291fe39e0a6-0"
+      ],
+      "settings": {
+        "desktop_content_position": "right",
+        "content_alignment": "right",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "ccdfc78e-bc52-481d-9fbb-5e9c11b24f42": {
+      "type": "rich-text",
+      "blocks": {
+        "90281185-9691-4637-b4fb-c2994f79eb93": {
+          "type": "text",
+          "settings": {
+            "text": "<p>{{ page.metafields.custom.contenido_expo | metafield_tag }}<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "90281185-9691-4637-b4fb-c2994f79eb93"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "876f6df4-bdbd-4f83-8ea9-3fd9d1e4c6c7": {
+      "type": "rich-text",
+      "blocks": {
+        "6a289758-3a4a-4d59-89e4-39eb76c9cccc": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>{{ page.metafields.custom.subtitulo_1.value }}<\/p>",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "6a289758-3a4a-4d59-89e4-39eb76c9cccc"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "06a15c0a-4f15-4511-af5e-0601dccb7df3": {
+      "type": "rich-text",
+      "blocks": {
+        "93cdc8a8-f32b-4e26-9559-a65044637c69": {
+          "type": "text",
+          "settings": {
+            "text": "<p>{{ page.metafields.custom.contenido_subtitulo_1 | metafield_tag }}<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "93cdc8a8-f32b-4e26-9559-a65044637c69"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "f383c6d1-7558-4854-b44e-d096886d13c9": {
+      "type": "video",
+      "disabled": true,
+      "settings": {
+        "heading": "Fanny Voucher",
+        "heading_size": "h1",
+        "cover_image": "shopify:\/\/shop_images\/fanny-voucher-foto-portada-arte-exhibition-gallery.jpg",
+        "video_url": "https:\/\/vimeo.com\/772495256?embedded=true&source=video_title&owner=91313133",
+        "description": "making of the Heliograbados",
+        "full_width": false,
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     }
   },
   "order": [
-    "main"
+    "main",
+    "c00648a4-6961-4960-b615-3bf8e32889a5",
+    "93ac726f-718e-45e1-b891-63ab7998f93b",
+    "ccdfc78e-bc52-481d-9fbb-5e9c11b24f42",
+    "876f6df4-bdbd-4f83-8ea9-3fd9d1e4c6c7",
+    "06a15c0a-4f15-4511-af5e-0601dccb7df3",
+    "f383c6d1-7558-4854-b44e-d096886d13c9"
   ]
 }

@@ -1,5 +1,534 @@
 {
   "sections": {
+    "de973e68-80e6-4cc7-815b-1d5a4f6cb95a": {
+      "type": "image-with-text",
+      "disabled": true,
+      "blocks": {
+        "8fee8747-e957-4acc-8cd8-d5c1e5baad5e": {
+          "type": "heading",
+          "settings": {
+            "heading": "\"Los 90’s\"",
+            "heading_size": "h1"
+          }
+        },
+        "2b3d00c2-49f3-411b-99c3-d03d8c4d1e12": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em><strong>\"...Esta serie de fotografías<\/strong><\/em><strong> <\/strong><em><strong>es un homenaje a todos aquellos artistas que llenaron el estudio de color. Música, plumas, lentejuelas…fueron la tónica diaria de aquellos años dorados…\"<\/strong><\/em><\/p><p>La temática expuesta era parte de la vida misma y de nuestra gente. Poniendo el acento en el interés humano, en una ciudad viva de siempre y donde las fotografías dotan a su vez de un contenido social.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "7645bc81-5f5a-4564-8dbd-510c92e358f0": {
+          "type": "button",
+          "settings": {
+            "button_label": "more coming soon!",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "8fee8747-e957-4acc-8cd8-d5c1e5baad5e",
+        "2b3d00c2-49f3-411b-99c3-d03d8c4d1e12",
+        "7645bc81-5f5a-4564-8dbd-510c92e358f0"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Matiz-gallery-art-carmen-carrazquez-barcelona-buy-art-online-photo-print.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "7754f78a-99c4-4b70-be32-4e52c24547f9": {
+      "type": "image-with-text",
+      "blocks": {
+        "a78f1fd8-84ea-4761-839d-1115fb8d0447": {
+          "type": "heading",
+          "settings": {
+            "heading": "\"My religion is very simple\"",
+            "heading_size": "h2"
+          }
+        },
+        "9d6064dc-992f-4189-ac20-8d91117124e0": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Simon Cruz's oil paintings narrate a bridge in between abstract art and surrealism, in between the unconscious and awareness, with joyous touch of color.<br\/><br\/>2 x 2 m<br\/><br\/>Oil on canvas<\/p>",
+            "text_style": "body"
+          }
+        },
+        "0f3f27c9-79ff-4544-98e7-cd2b4b13eb7e": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/products\/copia-de-simon-cruz-oleo-sobre-lienzo-alta-sociedad-230-x200-cm"
+          }
+        }
+      },
+      "block_order": [
+        "a78f1fd8-84ea-4761-839d-1115fb8d0447",
+        "9d6064dc-992f-4189-ac20-8d91117124e0",
+        "0f3f27c9-79ff-4544-98e7-cd2b4b13eb7e"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/05_Cruz_My_religion_is_very_simple_oleo_sobre_lienzo.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "f5cafa95-901d-4617-b4dc-d15cc99d84a8": {
+      "type": "image-with-text",
+      "blocks": {
+        "a2067f9b-33d7-48a0-ac49-8a558a479440": {
+          "type": "heading",
+          "settings": {
+            "heading": "\"Alex Voinea\"",
+            "heading_size": "h1"
+          }
+        },
+        "e2b617ea-47e9-4512-ab3c-62eb5e4f4e48": {
+          "type": "text",
+          "settings": {
+            "text": "<p>This explosion of <strong>color<\/strong> on a white background paper, is just something you cant stop looking at. The accidental but confident strokes of the brush fills up the paper with a rush of colors<\/p><p>78 x 56 cm<\/p><p> Acrylic, on paper.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "b5ccb275-e166-472b-9073-69607fe37fcd": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/products\/alex-voinea-acrylic-on-paper-2"
+          }
+        }
+      },
+      "block_order": [
+        "a2067f9b-33d7-48a0-ac49-8a558a479440",
+        "e2b617ea-47e9-4512-ab3c-62eb5e4f4e48",
+        "b5ccb275-e166-472b-9073-69607fe37fcd"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/matiz-art-gallery-alex-voinea-acrylic-on-canvas-buy-art-online-barcelon-to-the-world-artfair-art-collector.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "20b14852-def0-4ee1-a51c-0963789f2471": {
+      "type": "image-with-text",
+      "blocks": {
+        "ee580e4a-dd10-472b-a08d-33e87a0410c3": {
+          "type": "heading",
+          "settings": {
+            "heading": "\"16042022\"",
+            "heading_size": "h1"
+          }
+        },
+        "08098aef-89c2-494b-b387-f5eef76d50dc": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A hidden pomelo stripe with 2 dominant red bands above, supported by a deep cyan and midnight blue case gives this abstract composition weight, contrast and depth. A piece that wont go unnoticed in a sophisticated space.<\/p><p>61×50 cm<\/p><p> Acrylic, graphite, spray<br\/>paint and gesso on wood. 2021.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "b4fdbd01-c2d3-4815-97a8-661c7449914c": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/products\/alberto-ruiz-villar-acrylic-spray-paint-ink-plaster-and-graphite-on-canvas-1"
+          }
+        }
+      },
+      "block_order": [
+        "ee580e4a-dd10-472b-a08d-33e87a0410c3",
+        "08098aef-89c2-494b-b387-f5eef76d50dc",
+        "b4fdbd01-c2d3-4815-97a8-661c7449914c"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Matiz-art-gallery-acrylic-spray-paint-graphite-gesso-on-canvas-buy-online-alberto-ruiz-villar-museum-present.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "564c58d8-0eca-4f23-86da-223f16712054": {
+      "type": "image-with-text",
+      "blocks": {
+        "39c9fda3-e6f1-4125-a687-4489d35bbe78": {
+          "type": "heading",
+          "settings": {
+            "heading": "\"Alex Voinea\"",
+            "heading_size": "h1"
+          }
+        },
+        "9343da3d-e1b2-4912-a3dc-bfa62bb2dbda": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Alex Voinea<\/strong> is a Romanian artist, based in Barcelona for more than 20 years. Alex is one of our most veteran artists and a participant in art fairs all over Europe and America. <\/p><p>this is a smaller format, instead of a canvas, alex voinea, paints with acrylic on a thick paper. The background, a yellow gradient with colors that stamp the paper.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "3d0d76c3-10cc-4077-818f-638403e7a6d6": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/products\/alex-voinea-acrylic-on-paper-3"
+          }
+        }
+      },
+      "block_order": [
+        "39c9fda3-e6f1-4125-a687-4489d35bbe78",
+        "9343da3d-e1b2-4912-a3dc-bfa62bb2dbda",
+        "3d0d76c3-10cc-4077-818f-638403e7a6d6"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/4_Acrylic_on_paper_78x_56_cm_890.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "9404cd0c-3303-472c-a755-2f241537b117": {
+      "type": "image-with-text",
+      "blocks": {
+        "52afb697-b30b-41a8-97e8-942010891cf9": {
+          "type": "heading",
+          "settings": {
+            "heading": "\"EGARI\"",
+            "heading_size": "h1"
+          }
+        },
+        "a2851598-8de7-44ca-8613-c5e9b1f5ec9d": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Beautifully made triptych painting from Palma Alvariño now being showed in <a href=\"https:\/\/www.instagram.com\/explore\/tags\/matiz_bcn\/\"><strong>#matiz_bcn<\/strong><\/a>.<br\/>It instantly imbues the space with outstanding style and modernity. This light espresso color fills the canvas with a hard touch of class and intention.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "4549c279-0d7b-4d2f-9503-ffe93b19bb49": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/products\/palma-alvarino-egari-triptych"
+          }
+        }
+      },
+      "block_order": [
+        "52afb697-b30b-41a8-97e8-942010891cf9",
+        "a2851598-8de7-44ca-8613-c5e9b1f5ec9d",
+        "4549c279-0d7b-4d2f-9503-ffe93b19bb49"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/04_Palma_Alvarino_EGARI_ACrylic_on_canvas_120x83_4600_._1.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "efd44ae8-635f-4b1d-b31b-295a0a5faa9a": {
+      "type": "image-with-text",
+      "blocks": {
+        "14b28c23-e636-4c2d-85eb-ff97659dd75d": {
+          "type": "heading",
+          "settings": {
+            "heading": "\"Jordi Artigas\"",
+            "heading_size": "h1"
+          }
+        },
+        "584fcb49-aa2e-4908-bd26-3479b7f86dd8": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Jordi Artigas<\/strong> earthy pigments mixed with a neon orange and a Yale blue makes for a beautiful composition.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "5d8bb2a3-7851-476c-97c5-bf42085e9c74": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/products\/artigas-mixed-media-on-canvas-9"
+          }
+        }
+      },
+      "block_order": [
+        "14b28c23-e636-4c2d-85eb-ff97659dd75d",
+        "584fcb49-aa2e-4908-bd26-3479b7f86dd8",
+        "5d8bb2a3-7851-476c-97c5-bf42085e9c74"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/matiz-art-gallery-jordi-artigas-buy-art-online-barcelona-museum-artfair.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "0a33264a-6658-483a-bccb-81cf1e7bb45f": {
+      "type": "image-with-text",
+      "blocks": {
+        "7414079f-7906-4f05-b871-a85258befff0": {
+          "type": "heading",
+          "settings": {
+            "heading": "\"Goal\"",
+            "heading_size": "h1"
+          }
+        },
+        "a73da1ec-d098-4226-8477-d852d87ce196": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Carlos Delgado´s work now exposed in barcelona!<\/p>",
+            "text_style": "body"
+          }
+        },
+        "3613ea8f-a63e-4676-a34a-4fb5f181c394": {
+          "type": "button",
+          "settings": {
+            "button_label": "more info coming soon!",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "7414079f-7906-4f05-b871-a85258befff0",
+        "a73da1ec-d098-4226-8477-d852d87ce196",
+        "3613ea8f-a63e-4676-a34a-4fb5f181c394"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Matiz-art-gallery-carlos-delgado-buy-online-art-collector-barcelona-artfair.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "457d7cd1-56cd-4bb0-80ee-c69ef64c526b": {
+      "type": "image-with-text",
+      "blocks": {
+        "125a0fc0-c381-4ded-ba98-89a64bcbc55b": {
+          "type": "heading",
+          "settings": {
+            "heading": "\"Onírico 1\"",
+            "heading_size": "h1"
+          }
+        },
+        "0db2236e-1121-49f3-bc7e-4f92a5c27bb7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Rafael Dussan focuses his work around the concept of the human body, the human condition and the sensuality based on a clear Renaissance influence.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "62f4be74-76c7-45d9-9011-0a1eb152db18": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/products\/copia-de-rafael-dussan-mixed-media-acrylic-charcoal-pigments-and-pastel-on-laid-paper"
+          }
+        }
+      },
+      "block_order": [
+        "125a0fc0-c381-4ded-ba98-89a64bcbc55b",
+        "0db2236e-1121-49f3-bc7e-4f92a5c27bb7",
+        "62f4be74-76c7-45d9-9011-0a1eb152db18"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Matiz-art-gallery-barcelona-rafael-dussan-painting-buy-art-online-1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "2fa34240-acd3-45fc-8ae8-d60ec6b983fa": {
+      "type": "image-with-text",
+      "blocks": {
+        "d2895b4a-5de4-4a19-88a1-24f630d16b42": {
+          "type": "heading",
+          "settings": {
+            "heading": "\"Maleza\"",
+            "heading_size": "h1"
+          }
+        },
+        "cfdebebe-7e70-472c-8711-d530330e8fd5": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Maleza<\/strong> is born from the desire to reconnect spontaneously with nature, and as a celebration of my land. Weed (maleza) can be read as an unwanted but also a free willed element; less controlled and intervened, natural, and always there. Weed represents the wild and all the natural instincts that revive again, once we allow them spaces for it. Like the plants that grow on the sidewalks, nature — both around us and within oneself — will find a way to emerge, resist, and succeed.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "14ef0dbf-f1f5-49c9-8427-d970529d87c2": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/products\/simon-sepulveda-oleo-sobre-madera"
+          }
+        }
+      },
+      "block_order": [
+        "d2895b4a-5de4-4a19-88a1-24f630d16b42",
+        "cfdebebe-7e70-472c-8711-d530330e8fd5",
+        "14ef0dbf-f1f5-49c9-8427-d970529d87c2"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Matiz-art-gallery-Painting-art-oil-wood-simon-sepulveda-barcelona-buy-online-2.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "867eccaf-e889-4c72-9f9d-57ffb57229ee": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--15928001396933__867eccaf-e889-4c72-9f9d-57ffb57229ee-1670517550a249dc58-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "‘26082021’",
+            "heading_size": "h1"
+          }
+        },
+        "template--15928001396933__867eccaf-e889-4c72-9f9d-57ffb57229ee-1670517550a249dc58-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Alberto Ruiz Villar´s shapes, forms and different use of materials makes for a unique and marvelous acquisition for the buyer. the Spray paint, graphite and gesso give a subtle relief on  the canvas.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "template--15928001396933__867eccaf-e889-4c72-9f9d-57ffb57229ee-1670517550a249dc58-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/products\/alberto-ruiz-villar-pintura-en-aerosol-acrilico-tinta-yeso-y-grafito-sobre-madera"
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001396933__867eccaf-e889-4c72-9f9d-57ffb57229ee-1670517550a249dc58-0",
+        "template--15928001396933__867eccaf-e889-4c72-9f9d-57ffb57229ee-1670517550a249dc58-1",
+        "template--15928001396933__867eccaf-e889-4c72-9f9d-57ffb57229ee-1670517550a249dc58-2"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Matiz-art-gallery-acrylic-spray-paint-graphite-gesso-on-canvas-buy-online-alberto-ruiz-villar.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "97098387-d780-4e51-9166-c7b5c70c7300": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--15928001396933__97098387-d780-4e51-9166-c7b5c70c7300-1670437153d9f7e3cc-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Alex Voinea",
+            "heading_size": "h1"
+          }
+        },
+        "template--15928001396933__97098387-d780-4e51-9166-c7b5c70c7300-1670437153d9f7e3cc-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>This amazing 2 by 2 m acrylic painting, now exhibited in <strong>MATIZ<\/strong>.<\/p><p>Using spontaneous strokes, the artist, creates a penetrating composition leaving the viewer in awe. <\/p>",
+            "text_style": "body"
+          }
+        },
+        "template--15928001396933__97098387-d780-4e51-9166-c7b5c70c7300-1670437153d9f7e3cc-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/products\/alex-voinea-acrylic-on-canvas-2"
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001396933__97098387-d780-4e51-9166-c7b5c70c7300-1670437153d9f7e3cc-0",
+        "template--15928001396933__97098387-d780-4e51-9166-c7b5c70c7300-1670437153d9f7e3cc-1",
+        "template--15928001396933__97098387-d780-4e51-9166-c7b5c70c7300-1670437153d9f7e3cc-2"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Art-gallery-matiz-alex-voinea-2by2-acrylic-on-canvas-buy-art-online-present-shop_EDIT_8f3a0e86-84ef-40d9-bd60-08dc94721fbc.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "main": {
       "type": "main-article",
       "blocks": {
@@ -39,6 +568,18 @@
     }
   },
   "order": [
+    "de973e68-80e6-4cc7-815b-1d5a4f6cb95a",
+    "7754f78a-99c4-4b70-be32-4e52c24547f9",
+    "f5cafa95-901d-4617-b4dc-d15cc99d84a8",
+    "20b14852-def0-4ee1-a51c-0963789f2471",
+    "564c58d8-0eca-4f23-86da-223f16712054",
+    "9404cd0c-3303-472c-a755-2f241537b117",
+    "efd44ae8-635f-4b1d-b31b-295a0a5faa9a",
+    "0a33264a-6658-483a-bccb-81cf1e7bb45f",
+    "457d7cd1-56cd-4bb0-80ee-c69ef64c526b",
+    "2fa34240-acd3-45fc-8ae8-d60ec6b983fa",
+    "867eccaf-e889-4c72-9f9d-57ffb57229ee",
+    "97098387-d780-4e51-9166-c7b5c70c7300",
     "main"
   ]
 }

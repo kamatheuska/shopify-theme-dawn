@@ -16,9 +16,9 @@
     "type_body_font": "work_sans_n4",
     "body_scale": 100,
     "page_width": 1600,
-    "spacing_sections": 0,
-    "spacing_grid_horizontal": 24,
-    "spacing_grid_vertical": 40,
+    "spacing_sections": 32,
+    "spacing_grid_horizontal": 32,
+    "spacing_grid_vertical": 32,
     "buttons_border_thickness": 1,
     "buttons_border_opacity": 100,
     "buttons_radius": 30,
@@ -27,9 +27,9 @@
     "buttons_shadow_vertical_offset": 4,
     "buttons_shadow_blur": 5,
     "variant_pills_border_thickness": 1,
-    "variant_pills_border_opacity": 55,
+    "variant_pills_border_opacity": 100,
     "variant_pills_radius": 40,
-    "variant_pills_shadow_opacity": 0,
+    "variant_pills_shadow_opacity": 100,
     "variant_pills_shadow_horizontal_offset": 0,
     "variant_pills_shadow_vertical_offset": 4,
     "variant_pills_shadow_blur": 5,
@@ -78,14 +78,14 @@
     "text_boxes_radius": 0,
     "text_boxes_shadow_opacity": 0,
     "text_boxes_shadow_horizontal_offset": 0,
-    "text_boxes_shadow_vertical_offset": 4,
+    "text_boxes_shadow_vertical_offset": 0,
     "text_boxes_shadow_blur": 5,
     "media_border_thickness": 1,
     "media_border_opacity": 5,
     "media_radius": 0,
     "media_shadow_opacity": 0,
     "media_shadow_horizontal_offset": 0,
-    "media_shadow_vertical_offset": 4,
+    "media_shadow_vertical_offset": 0,
     "media_shadow_blur": 5,
     "popup_border_thickness": 1,
     "popup_border_opacity": 10,
@@ -96,7 +96,7 @@
     "popup_shadow_blur": 5,
     "drawer_border_thickness": 1,
     "drawer_border_opacity": 10,
-    "drawer_shadow_opacity": 0,
+    "drawer_shadow_opacity": 10,
     "drawer_shadow_horizontal_offset": 0,
     "drawer_shadow_vertical_offset": 4,
     "drawer_shadow_blur": 5,
@@ -107,16 +107,17 @@
     "accent_icons": "text",
     "social_twitter_link": "",
     "social_facebook_link": "",
-    "social_pinterest_link": "",
+    "social_pinterest_link": "https:\/\/www.pinterest.es\/MatizGallery\/",
     "social_instagram_link": "https:\/\/www.instagram.com\/matiz_bcn\/",
     "social_tiktok_link": "",
     "social_tumblr_link": "",
     "social_snapchat_link": "",
-    "social_youtube_link": "",
+    "social_youtube_link": "https:\/\/www.youtube.com\/channel\/UCqDOawfk3AyH74HBMHBZ7iQ",
     "social_vimeo_link": "",
     "predictive_search_enabled": true,
     "predictive_search_show_vendor": false,
     "predictive_search_show_price": false,
+    "favicon": "shopify:\/\/shop_images\/01_favicon.png",
     "currency_code_enabled": true,
     "cart_type": "notification",
     "show_vendor": false,
@@ -124,6 +125,21 @@
     "sections": {
       "announcement-bar": {
         "type": "announcement-bar",
+        "blocks": {
+          "1ab3df31-ef7a-41ce-a6d6-b2ea1505aea8": {
+            "type": "announcement",
+            "disabled": true,
+            "settings": {
+              "text": "Welcome to our store",
+              "text_alignment": "center",
+              "color_scheme": "accent-1",
+              "link": ""
+            }
+          }
+        },
+        "block_order": [
+          "1ab3df31-ef7a-41ce-a6d6-b2ea1505aea8"
+        ],
         "settings": {
         }
       },
@@ -136,7 +152,7 @@
           "logo_position": "middle-left",
           "menu": "main-menu",
           "menu_type_desktop": "dropdown",
-          "show_line_separator": true,
+          "show_line_separator": false,
           "enable_sticky_header": true,
           "mobile_logo_position": "center",
           "margin_bottom": 0,
@@ -147,18 +163,18 @@
       "footer": {
         "type": "footer",
         "blocks": {
-          "footer-0": {
+          "159b0265-8116-4f47-a778-620ea23df82d": {
             "type": "link_list",
             "settings": {
-              "heading": "Quick links",
-              "menu": "footer"
+              "heading": "Address",
+              "menu": "address"
             }
           },
-          "footer-1": {
+          "e0a36886-af01-4ad5-a6b6-04696be2f9a9": {
             "type": "link_list",
             "settings": {
-              "heading": "Info",
-              "menu": "footer"
+              "heading": "Tuesday to Saturday",
+              "menu": "schedule"
             }
           },
           "3fc2343d-da00-4523-898a-8ebee0b0f970": {
@@ -167,20 +183,12 @@
               "heading": "Website by",
               "menu": "website-by-haipox"
             }
-          },
-          "footer-2": {
-            "type": "text",
-            "settings": {
-              "heading": "Made",
-              "subtext": "<p>Share contact information, store details, and brand content with your customers.<\/p>"
-            }
           }
         },
         "block_order": [
-          "footer-0",
-          "footer-1",
-          "3fc2343d-da00-4523-898a-8ebee0b0f970",
-          "footer-2"
+          "159b0265-8116-4f47-a778-620ea23df82d",
+          "e0a36886-af01-4ad5-a6b6-04696be2f9a9",
+          "3fc2343d-da00-4523-898a-8ebee0b0f970"
         ],
         "settings": {
           "color_scheme": "background-1",

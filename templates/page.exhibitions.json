@@ -1,0 +1,262 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "bdc583d2-543b-4766-a3d0-8f2a8eb97434": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15935551111365__bdc583d2-543b-4766-a3d0-8f2a8eb97434-167042458367d4553e-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>What´s on<\/p>",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "template--15935551111365__bdc583d2-543b-4766-a3d0-8f2a8eb97434-167042458367d4553e-0"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "f41a7e85-75d5-4c3e-a98f-a2967cefd82b": {
+      "type": "image-banner",
+      "blocks": {
+        "template--15928001298629__f41a7e85-75d5-4c3e-a98f-a2967cefd82b-166981827020ab687a-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text_style": "body"
+          }
+        },
+        "template--15928001298629__f41a7e85-75d5-4c3e-a98f-a2967cefd82b-166981827020ab687a-2": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "more",
+            "button_link_1": "shopify:\/\/pages\/contactanos",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001298629__f41a7e85-75d5-4c3e-a98f-a2967cefd82b-166981827020ab687a-1",
+        "template--15928001298629__f41a7e85-75d5-4c3e-a98f-a2967cefd82b-166981827020ab687a-2"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Palmaalvarino-Matizgallery-painter-Abstract-Barcelona_33282544-3617-4fe3-9d07-a07f171f49c5.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "adapt_height_first_image": false,
+        "desktop_content_position": "bottom-left",
+        "show_text_box": true,
+        "desktop_content_alignment": "left",
+        "color_scheme": "accent-1",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "1131d24d-ec86-436b-886b-87d746dc460b": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--15935551111365__1131d24d-ec86-436b-886b-87d746dc460b-16702633000bda61af-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Nicolas Cifuentes",
+            "heading_size": "h1"
+          }
+        },
+        "template--15935551111365__1131d24d-ec86-436b-886b-87d746dc460b-16702633000bda61af-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The writing of appearances is a sensory and poetic journey that questions the limits of what’s perceivable, as we trace the route that leads to the ancient city of gold of the Tayronas. Using <strong>photography<\/strong> as the medium, An exploration of identity...<\/p><p><strong>25.11.022 - 30.11.202.<\/strong><\/p>",
+            "text_style": "body"
+          }
+        },
+        "template--15935551111365__1131d24d-ec86-436b-886b-87d746dc460b-16702633000bda61af-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/pages\/copy-exhibitions"
+          }
+        }
+      },
+      "block_order": [
+        "template--15935551111365__1131d24d-ec86-436b-886b-87d746dc460b-16702633000bda61af-0",
+        "template--15935551111365__1131d24d-ec86-436b-886b-87d746dc460b-16702633000bda61af-1",
+        "template--15935551111365__1131d24d-ec86-436b-886b-87d746dc460b-16702633000bda61af-2"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Matiz-art-gallery-nicolas-cifuentes-corazon-selva-colombia-photo-barcelona-born.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "510a5bd8-cd94-4f36-9424-16d5f70e5101": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--15928001298629__510a5bd8-cd94-4f36-9424-16d5f70e5101-1669825501a01660d8-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Jordi Artigas",
+            "heading_size": "h1"
+          }
+        },
+        "template--15928001298629__510a5bd8-cd94-4f36-9424-16d5f70e5101-1669825501a01660d8-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The artistic work of Jordi Artigas is the result of his constant search for new natural and earthy pigments; a profound evolution in his career as an <strong>painter<\/strong> that at this moment is in full creative maturity.<\/p><p><strong>1.09.2022 - 1.10.202.<\/strong><\/p>",
+            "text_style": "body"
+          }
+        },
+        "template--15928001298629__510a5bd8-cd94-4f36-9424-16d5f70e5101-1669825501a01660d8-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/pages\/jordi-artigas"
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001298629__510a5bd8-cd94-4f36-9424-16d5f70e5101-1669825501a01660d8-0",
+        "template--15928001298629__510a5bd8-cd94-4f36-9424-16d5f70e5101-1669825501a01660d8-1",
+        "template--15928001298629__510a5bd8-cd94-4f36-9424-16d5f70e5101-1669825501a01660d8-2"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Matiz-art-gallery-jordi-artigas-painter-upsidedown-151x119-3900-mixedmediaoncanvas-2_0d1cd344-d4cd-46ff-b012-862a1e8235b2.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "a215b524-656c-401a-b3d2-94a1f433404a": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--15928001298629__a215b524-656c-401a-b3d2-94a1f433404a-1669825501a01660d8-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "P.A.F.",
+            "heading_size": "h1"
+          }
+        },
+        "template--15928001298629__a215b524-656c-401a-b3d2-94a1f433404a-1669825501a01660d8-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>a joint art exhibition in between <strong>Palma Alvariño<\/strong>, <strong>Florent Dumortier <\/strong>and <strong>Alberto Ruiz<\/strong>. A distinct travel in between the abstraction of art.<\/p><p><strong>16.06.2022 - 20.07.2022<\/strong><\/p>",
+            "text_style": "body"
+          }
+        },
+        "template--15928001298629__a215b524-656c-401a-b3d2-94a1f433404a-1669825501a01660d8-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/collections\/alberto-ruiz-villar"
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001298629__a215b524-656c-401a-b3d2-94a1f433404a-1669825501a01660d8-0",
+        "template--15928001298629__a215b524-656c-401a-b3d2-94a1f433404a-1669825501a01660d8-1",
+        "template--15928001298629__a215b524-656c-401a-b3d2-94a1f433404a-1669825501a01660d8-2"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/matiz-art-gallery-alberto-Ruiz-Acrylic-_graphite-spray_paint-gesso-canvas-painter-barcelona-born.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "a34109f5-1fa8-4424-8b24-c7f40f9ab28d": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--15935551111365__a34109f5-1fa8-4424-8b24-c7f40f9ab28d-16702633000bda61af-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Claude Andreini",
+            "heading_size": "h1"
+          }
+        },
+        "template--15935551111365__a34109f5-1fa8-4424-8b24-c7f40f9ab28d-16702633000bda61af-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>He is an artist who travels through textures and volumes from <strong>sculpture<\/strong> to <strong>photography<\/strong>. Born as an analogue photographer, he adapted to digital by preparing the photographic printing support with materials such as plaster and paper. <\/p><p><strong>1.01.2022 - 01.02.2022<\/strong><\/p>",
+            "text_style": "body"
+          }
+        },
+        "template--15935551111365__a34109f5-1fa8-4424-8b24-c7f40f9ab28d-16702633000bda61af-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/collections\/claude-andreini-final"
+          }
+        }
+      },
+      "block_order": [
+        "template--15935551111365__a34109f5-1fa8-4424-8b24-c7f40f9ab28d-16702633000bda61af-0",
+        "template--15935551111365__a34109f5-1fa8-4424-8b24-c7f40f9ab28d-16702633000bda61af-1",
+        "template--15935551111365__a34109f5-1fa8-4424-8b24-c7f40f9ab28d-16702633000bda61af-2"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Matiz-art-gallery-CLAUDE-ANDREINI-Sculptures-barcelona-born.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "bdc583d2-543b-4766-a3d0-8f2a8eb97434",
+    "f41a7e85-75d5-4c3e-a98f-a2967cefd82b",
+    "1131d24d-ec86-436b-886b-87d746dc460b",
+    "510a5bd8-cd94-4f36-9424-16d5f70e5101",
+    "a215b524-656c-401a-b3d2-94a1f433404a",
+    "a34109f5-1fa8-4424-8b24-c7f40f9ab28d"
+  ]
+}

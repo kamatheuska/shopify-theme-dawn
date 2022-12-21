@@ -1,17 +1,77 @@
 {
   "sections": {
+    "29cf11a6-baee-4d90-98cd-ea986e06b112": {
+      "type": "rich-text",
+      "blocks": {
+        "3d381287-86b6-457d-9807-a0f48f701802": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>{{ collection.title }}<\/p>",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "3d381287-86b6-457d-9807-a0f48f701802"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "ee55e88f-8b0e-4b04-877a-aa7427fa0ab3": {
+      "type": "image-banner",
+      "settings": {
+        "image": "{{ collection.image }}",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "adapt_height_first_image": false,
+        "desktop_content_position": "bottom-left",
+        "show_text_box": true,
+        "desktop_content_alignment": "left",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
     "banner": {
       "type": "main-collection-banner",
-      "disabled": true,
       "settings": {
         "show_collection_description": true,
         "show_collection_image": false,
         "color_scheme": "background-1"
       }
     },
+    "f0691b81-3836-4e1b-9e24-27b62f0aeb4f": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15928001560773__f0691b81-3836-4e1b-9e24-27b62f0aeb4f-1670423080e7a0d876-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>Artworks<\/p>",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001560773__f0691b81-3836-4e1b-9e24-27b62f0aeb4f-1670423080e7a0d876-0"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
     "product-grid": {
       "type": "main-collection-product-grid",
-      "disabled": true,
       "settings": {
         "products_per_page": 16,
         "columns_desktop": 4,
@@ -24,12 +84,36 @@
         "filter_type": "horizontal",
         "enable_sorting": true,
         "columns_mobile": "2",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 0,
+        "padding_bottom": 32
+      }
+    },
+    "7bbd63c1-4841-44d0-9933-04a0913792f4": {
+      "type": "rich-text",
+      "blocks": {
+        "e20dac98-de41-4bf5-b8dd-2bf336a5cd23": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>Exhibitions<\/p>",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "e20dac98-de41-4bf5-b8dd-2bf336a5cd23"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 32
       }
     },
     "f509fbd3-012d-4f43-a348-62e9020d32a4": {
       "type": "matiz-collection-list",
+      "disabled": true,
       "blocks": {
         "template--15928001560773__f509fbd3-012d-4f43-a348-62e9020d32a4-1669658456f0ef1c3a-0": {
           "type": "featured_collection",
@@ -70,8 +154,12 @@
     }
   },
   "order": [
+    "29cf11a6-baee-4d90-98cd-ea986e06b112",
+    "ee55e88f-8b0e-4b04-877a-aa7427fa0ab3",
     "banner",
+    "f0691b81-3836-4e1b-9e24-27b62f0aeb4f",
     "product-grid",
+    "7bbd63c1-4841-44d0-9933-04a0913792f4",
     "f509fbd3-012d-4f43-a348-62e9020d32a4"
   ]
 }

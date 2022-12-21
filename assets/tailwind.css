@@ -531,10 +531,6 @@ video {
   margin-top: 50px;
 }
 
-.tw-mt-\[30px\] {
-  margin-top: 30px;
-}
-
 .tw-block {
   display: block;
 }
@@ -593,56 +589,12 @@ video {
   line-height: 2rem;
 }
 
-.tw-text-\[18px\] {
-  font-size: 18px;
-}
-
 .tw-font-black {
   font-weight: 900;
 }
 
 .tw-font-bold {
   font-weight: 700;
-}
-
-.tw-font-extralight {
-  font-weight: 200;
-}
-
-.tw-leading-5 {
-  line-height: 1.25rem;
-}
-
-.tw-leading-6 {
-  line-height: 1.5rem;
-}
-
-.tw-leading-\[21px\] {
-  line-height: 21px;
-}
-
-.tw-leading-\[29px\] {
-  line-height: 29px;
-}
-
-.tw-leading-\[0em\] {
-  line-height: 0em;
-}
-
-.tw-leading-\[2em\] {
-  line-height: 2em;
-}
-
-.tw-leading-normal {
-  line-height: 1.5;
-}
-
-.tw-tracking-normal {
-  letter-spacing: 0em;
-}
-
-.tw-tracking-\[0px\] {
-  letter-spacing: 0px;
 }
 
 .after\:tw-mx-2::after {

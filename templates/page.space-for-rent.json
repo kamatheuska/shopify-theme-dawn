@@ -1,0 +1,169 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "49a0b512-f44b-4e8f-a063-f449cd383c6d": {
+      "type": "image-banner",
+      "blocks": {
+        "template--15935551078597__49a0b512-f44b-4e8f-a063-f449cd383c6d-16701895440586a375-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "organize your exhibition with us",
+            "heading_size": "h2"
+          }
+        },
+        "template--15935551078597__49a0b512-f44b-4e8f-a063-f449cd383c6d-16701895440586a375-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "organiye zour event with us",
+            "text_style": "subtitle"
+          }
+        },
+        "template--15935551078597__49a0b512-f44b-4e8f-a063-f449cd383c6d-16701895440586a375-2": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "more",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--15935551078597__49a0b512-f44b-4e8f-a063-f449cd383c6d-16701895440586a375-0",
+        "template--15935551078597__49a0b512-f44b-4e8f-a063-f449cd383c6d-16701895440586a375-1",
+        "template--15935551078597__49a0b512-f44b-4e8f-a063-f449cd383c6d-16701895440586a375-2"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/art-gallery-matiz-barcelona-born-painting-esculpture-rent-space.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "adapt_height_first_image": false,
+        "desktop_content_position": "bottom-left",
+        "show_text_box": true,
+        "desktop_content_alignment": "left",
+        "color_scheme": "accent-1",
+        "mobile_content_alignment": "left",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "efd6c87d-ccfc-4916-b91d-b9a97643cea0": {
+      "type": "multicolumn",
+      "blocks": {
+        "template--15935551078597__efd6c87d-ccfc-4916-b91d-b9a97643cea0-16701902499a58687e-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/matiz-art-gallery-space-for-rent-barcelona-born.jpg",
+            "title": "",
+            "text": "<p>Prices will be discussed after consultation <br\/><br\/>Seated capacity 30 px<br\/>Capacity standing 70 px<br\/>Toilet 50 € <br\/>Deposit 200€.<br\/><br\/>It is allowed to organize a vernissage of the exhibition.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--15935551078597__efd6c87d-ccfc-4916-b91d-b9a97643cea0-16701902499a58687e-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Plan-matiz-gallery-art-space-for-rent-barcelona-born.png",
+            "title": "Plan",
+            "text": "<p><strong>100 m ² <\/strong>of exhibition space, <strong>5,30 m<\/strong> of room height <\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--15935551078597__efd6c87d-ccfc-4916-b91d-b9a97643cea0-16701902499a58687e-0",
+        "template--15935551078597__efd6c87d-ccfc-4916-b91d-b9a97643cea0-16701902499a58687e-1"
+      ],
+      "settings": {
+        "title": "Exhibition space details",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "more",
+        "button_link": "shopify:\/\/pages\/contactanos",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    },
+    "93e6eac7-ca6d-4088-a50f-7d720f32c753": {
+      "type": "multicolumn",
+      "blocks": {
+        "template--15935551078597__93e6eac7-ca6d-4088-a50f-7d720f32c753-16701902499a58687e-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Matiz-art-gallery-barcelona-juan-ramirez-curator-architect-designer-artist.png",
+            "title": "Juan Ramirez",
+            "text": "<p><strong>architect, curator, designer and co-founder<\/strong> of matiz gallery.<\/p>",
+            "link_label": "instagram",
+            "link": "https:\/\/www.instagram.com\/haipox\/"
+          }
+        },
+        "template--15935551078597__93e6eac7-ca6d-4088-a50f-7d720f32c753-16701902499a58687e-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Matiz-art-gallery-gallerist-project-management-barcleona-Ivonne-parra.png",
+            "title": "Ivonne Parra",
+            "text": "<p><strong>The Gallerist and original Founder <\/strong>of MATIZ, with years of experience in <strong>arts and project management<\/strong>, she brings fort and together an unique project with many artists and new ideas.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--15935551078597__93e6eac7-ca6d-4088-a50f-7d720f32c753-16701902499a58687e-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Nicolas-ramirez-IT-Consultant-Matiz-art-gallery-space-for-rent.png",
+            "title": "Nicolas Ramirez",
+            "text": "<p><strong>IT consultant<\/strong><\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--15935551078597__93e6eac7-ca6d-4088-a50f-7d720f32c753-16701902499a58687e-0",
+        "template--15935551078597__93e6eac7-ca6d-4088-a50f-7d720f32c753-16701902499a58687e-1",
+        "template--15935551078597__93e6eac7-ca6d-4088-a50f-7d720f32c753-16701902499a58687e-2"
+      ],
+      "settings": {
+        "title": "the team",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "more",
+        "button_link": "https:\/\/matizbcn.com\/pages\/contactanos",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    }
+  },
+  "order": [
+    "main",
+    "49a0b512-f44b-4e8f-a063-f449cd383c6d",
+    "efd6c87d-ccfc-4916-b91d-b9a97643cea0",
+    "93e6eac7-ca6d-4088-a50f-7d720f32c753"
+  ]
+}

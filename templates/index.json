@@ -6,7 +6,7 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "featured artist: Palma alvarino",
+            "heading": "Ft.art: \"my religion is very simple\"",
             "heading_size": "h0"
           }
         },
@@ -14,7 +14,7 @@
           "type": "buttons",
           "settings": {
             "button_label_1": "more",
-            "button_link_1": "shopify:\/\/collections\/all",
+            "button_link_1": "shopify:\/\/blogs\/news\/featured-artwork",
             "button_style_secondary_1": true,
             "button_label_2": "",
             "button_link_2": "",
@@ -27,9 +27,9 @@
         "button"
       ],
       "settings": {
-        "image": "shopify:\/\/shop_images\/Palmaalvarino_foto_bio.png",
+        "image": "shopify:\/\/shop_images\/05_Cruz_My_religion_is_very_simple_oleo_sobre_lienzo.jpg",
         "image_overlay_opacity": 0,
-        "image_height": "large",
+        "image_height": "medium",
         "adapt_height_first_image": false,
         "desktop_content_position": "bottom-left",
         "show_text_box": false,
@@ -46,41 +46,61 @@
         "column1": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Nicolas-Cifuentes-photographer-Matiz-Gallery-Barcelona.jpg",
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
-            "link_label": "",
-            "link": ""
+            "image": "shopify:\/\/shop_images\/Matiz-gallery-painter-Palma-alvarino-Abstract-Barcelona-born.png",
+            "title": "Palma Alvariño",
+            "text": "<p>The next <strong>exhibition<\/strong> in 2023, more info coming soon.<\/p>",
+            "link_label": "more",
+            "link": "shopify:\/\/collections\/palma-alvarino"
           }
         },
         "column2": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Nicolas-Cifuentes-Matiz-Gallery-photographer.jpg",
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
-            "link_label": "",
-            "link": ""
+            "image": "shopify:\/\/shop_images\/Matiz-art-gallery-nicolas-cifuentes-corazon-selva-colombia-photo-barcelona-born.png",
+            "title": "La escritura de las apariencias",
+            "text": "<p>The writing of appearances is a sensory and poetic journey that questions the limits of what’s perceivable, as we trace the route that leads to the ancient city of gold of the Tayronas. Using <strong>photography<\/strong> as the medium, An exploration of identity...<\/p><p><strong>25.11.022 - 30.11.202.<\/strong><\/p>",
+            "link_label": "more",
+            "link": "shopify:\/\/pages\/copy-exhibitions"
           }
         },
         "column3": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Nicolas-Cifuentes-photographer-Matiz-Gallery-Barcelona.jpg",
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
-            "link_label": "",
-            "link": ""
+            "image": "shopify:\/\/shop_images\/Matiz-art-gallery-jordi-artigas-painter-upsidedown-151x119-3900-mixed-media-on-canvas-barcelona-born.png",
+            "title": "Jordi Artigas",
+            "text": "<p>The artistic work of Jordi Artigas is the result of his constant search for new natural and earthy pigments; a profound evolution in his career as an <strong>painter<\/strong> that at this moment is in full creative maturity.<\/p><p><strong>1.09.2022 - 1.10.202.<\/strong><\/p>",
+            "link_label": "more",
+            "link": "shopify:\/\/collections\/jordi-artigas"
+          }
+        },
+        "60f9c37a-95f0-41d2-9e83-63288ab1fbc6": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/P.A.F_EXPO_Poster-01.png",
+            "title": "P.A.F",
+            "text": "<p>Joint art exhibition in between Palma Alvariño, Florent Dumortier and Jordi Artigas. A distinct travel in between the abstraction of art.<\/p>",
+            "link_label": "more",
+            "link": "shopify:\/\/collections\/alberto-ruiz-villar"
           }
         },
         "52fc71db-0a92-401a-881e-7c338175ba62": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Nicolas-Cifuentes-Matiz-Gallery-photographer.jpg",
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
-            "link_label": "",
-            "link": ""
+            "image": "shopify:\/\/shop_images\/CLAUDE-ANDREINI-Sculptures-Matiy-Gallerz-Art-barcelona-pink.png",
+            "title": "Claude Andreini",
+            "text": "<p>He is an artist who travels through textures and volumes from <strong>sculpture<\/strong> to <strong>photography<\/strong>. Born as an analogue photographer, he adapted to digital by preparing the photographic printing support with materials such as plaster and paper. <\/p><p><strong>1.01.2022 - 01.02.2022<\/strong><\/p>",
+            "link_label": "more",
+            "link": "shopify:\/\/collections\/claude-andreini-final"
+          }
+        },
+        "c31526ec-9fb3-4beb-81be-52ccab2def9f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/matiz-art-gallery-painter-Simon-Cruz-Acrylic-on-canvas-barcelona-born-mexico-street-art.png",
+            "title": "Simon Cruz",
+            "text": "<p>His<strong> paintings<\/strong> are an open invitation to observe with fresh eyes, emotional intelligence and intense colour, is the fusion of figurative art with creative abstraction, an open window to the aesthetic creativity of the everyday.<\/p><p><strong>01.11.2021- 01.12.2021<\/strong><\/p>",
+            "link_label": "more",
+            "link": "shopify:\/\/collections\/simon-cruz"
           }
         }
       },
@@ -88,13 +108,15 @@
         "column1",
         "column2",
         "column3",
-        "52fc71db-0a92-401a-881e-7c338175ba62"
+        "60f9c37a-95f0-41d2-9e83-63288ab1fbc6",
+        "52fc71db-0a92-401a-881e-7c338175ba62",
+        "c31526ec-9fb3-4beb-81be-52ccab2def9f"
       ],
       "settings": {
         "title": "News, Exhibitions",
         "heading_size": "h0",
         "image_width": "full",
-        "image_ratio": "adapt",
+        "image_ratio": "portrait",
         "columns_desktop": 4,
         "column_alignment": "left",
         "background_style": "none",

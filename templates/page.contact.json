@@ -1,24 +1,81 @@
 {
   "sections": {
+    "8a6a2178-5786-4567-9dfb-08d16c331867": {
+      "type": "multicolumn",
+      "blocks": {
+        "template--15928001265861__8a6a2178-5786-4567-9dfb-08d16c331867-1670339285f5f75354-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Matiz-art-gallery-barcelona-juan-ramirez-curator-architect-designer-artist.png",
+            "title": "Juan Ramirez",
+            "text": "<p><strong>architect, curator, designer and co-founder<\/strong> of matiz gallery.<\/p>",
+            "link_label": "instagram",
+            "link": "https:\/\/www.instagram.com\/haipox\/"
+          }
+        },
+        "template--15928001265861__8a6a2178-5786-4567-9dfb-08d16c331867-1670339285f5f75354-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Matiz-art-gallery-gallerist-project-management-barcleona-Ivonne-parra.png",
+            "title": "Ivonne Parra",
+            "text": "<p><strong>The Gallerist and original Founder <\/strong>of MATIZ, with years of experience in <strong>arts and project management<\/strong>, she brings fort and together an unique project with many artists and new ideas.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--15928001265861__8a6a2178-5786-4567-9dfb-08d16c331867-1670339285f5f75354-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Nicolas-ramirez-IT-Consultant-Matiz-art-gallery-space-for-rent.png",
+            "title": "Nicolas Ramirez",
+            "text": "<p><strong>IT consultant.<\/strong><\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001265861__8a6a2178-5786-4567-9dfb-08d16c331867-1670339285f5f75354-0",
+        "template--15928001265861__8a6a2178-5786-4567-9dfb-08d16c331867-1670339285f5f75354-1",
+        "template--15928001265861__8a6a2178-5786-4567-9dfb-08d16c331867-1670339285f5f75354-2"
+      ],
+      "settings": {
+        "title": "the team",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 32,
+        "padding_bottom": 0
+      }
+    },
     "main": {
       "type": "main-page",
       "settings": {
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 32,
+        "padding_bottom": 32
       }
     },
     "form": {
       "type": "contact-form",
       "settings": {
-        "heading": "",
+        "heading": "Subscribe to our newsletter!",
         "heading_size": "h1",
         "color_scheme": "background-1",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 32,
+        "padding_bottom": 32
       }
     }
   },
   "order": [
+    "8a6a2178-5786-4567-9dfb-08d16c331867",
     "main",
     "form"
   ]

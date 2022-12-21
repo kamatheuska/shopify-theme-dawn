@@ -1,5 +1,49 @@
 {
   "sections": {
+    "a2d1ce43-1e0c-4742-8651-18951d1520e5": {
+      "type": "image-with-text",
+      "blocks": {
+        "template--15928001462469__a2d1ce43-1e0c-4742-8651-18951d1520e5-167043720981623797-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Alex Voinea",
+            "heading_size": "h1"
+          }
+        },
+        "template--15928001462469__a2d1ce43-1e0c-4742-8651-18951d1520e5-167043720981623797-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>This amazing 2 by 2 m acrylic painting, now exhibited in <strong>MATIZ<\/strong>.<\/p><p>Using spontaneous strokes, the artist, creates a penetrating composition leaving the viewer in awe. <\/p>",
+            "text_style": "body"
+          }
+        },
+        "template--15928001462469__a2d1ce43-1e0c-4742-8651-18951d1520e5-167043720981623797-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "more",
+            "button_link": "shopify:\/\/products\/alex-voinea-acrylic-on-canvas-2"
+          }
+        }
+      },
+      "block_order": [
+        "template--15928001462469__a2d1ce43-1e0c-4742-8651-18951d1520e5-167043720981623797-0",
+        "template--15928001462469__a2d1ce43-1e0c-4742-8651-18951d1520e5-167043720981623797-1",
+        "template--15928001462469__a2d1ce43-1e0c-4742-8651-18951d1520e5-167043720981623797-2"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Art-gallery-matiz-alex-voinea-2by2-acrylic-on-canvas-buy-art-online-present-shop.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "main": {
       "type": "main-blog",
       "settings": {
@@ -14,6 +58,7 @@
     }
   },
   "order": [
+    "a2d1ce43-1e0c-4742-8651-18951d1520e5",
     "main"
   ]
 }
