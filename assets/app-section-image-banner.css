@@ -9,7 +9,6 @@
 
   .banner__heading {
     font-weight: 900;
-    font-size: 7.6rem;
   }
   .banner__buttons .button {
     font-size: 2rem;
@@ -24,3 +23,7 @@
     padding: 4rem 6rem;
   }
 } 
+
+.app-banner__buttons .button {
+
+}

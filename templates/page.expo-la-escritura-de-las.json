@@ -123,9 +123,9 @@
     },
     "f383c6d1-7558-4854-b44e-d096886d13c9": {
       "type": "video",
-      "disabled": true,
       "settings": {
         "heading": "Fanny Voucher",
+        "show_video": "true{{ page.metafields.custom.showvideo.value }}",
         "heading_size": "h1",
         "cover_image": "shopify:\/\/shop_images\/fanny-voucher-foto-portada-arte-exhibition-gallery.jpg",
         "video_url": "https:\/\/vimeo.com\/772495256?embedded=true&source=video_title&owner=91313133",

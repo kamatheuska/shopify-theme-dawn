@@ -2660,6 +2660,9 @@
     "video": {
       "name": "Video",
       "settings": {
+        "show_video": {
+          "label": "Show Video"
+        },
         "heading": {
           "label": "Heading"
         },
